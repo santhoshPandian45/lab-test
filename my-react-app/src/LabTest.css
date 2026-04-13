@@ -1,0 +1,78 @@
+ .container {
+   padding: 30px;
+   font-family: Arial;
+ }
+
+ .header {
+
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+ }
+
+ .add-btn {
+   background: #4da6ff;
+   color: white;
+   border: none;
+   padding: 8px 12px;
+   cursor: pointer;
+   border-radius: 5px;
+ }
+
+ .search {
+   background: #88baec7e;
+   margin: 5px 10;
+   padding: 20px;
+   width: 100px;
+ }
+
+ table {
+
+   width: 100%;
+   border-collapse: collapse;
+ }
+
+ th {
+   background: #88baec7e;
+
+   padding: 10px;
+   text-align: left;
+   border-bottom: 1px solid #ddd;
+ }
+
+ td {
+   padding: 10px;
+   text-align: left;
+   border-bottom: 1px solid #ddd;
+ }
+
+ .status {
+   background: #e6f4ea;
+   color: green;
+   padding: 4px 8px;
+   border-radius: 10px;
+   font-size: 12px;
+ }
+
+ .edit {
+   background: #e6f4ea;
+   color: rgb(4, 19, 4);
+   padding: 4px 8px;
+   border-radius: 10px;
+   font-size: 12px;
+   cursor: pointer;
+ }
+
+ .red {
+   background: #e6f4ea;
+   color: rgb(4, 19, 4);
+   padding: 4px 8px;
+   border-radius: 10px;
+   font-size: 12px;
+   cursor: pointer;
+ }
+  
+ .blue{
+  background:#4da6f
+  color:
+ }
